@@ -1,0 +1,6 @@
+{
+  "name": "街驿生活 - 社区服务名片",
+  "description": "专业、便利的社区服务商店官网，提供便民超市、生鲜、居家维修、家政服务及度假旅游等多元化生活服务。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
